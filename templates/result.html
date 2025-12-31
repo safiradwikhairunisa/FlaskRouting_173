@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+
+    <style>
+        body {
+            background-color: #eef6ff;
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        h2 {
+            color: green;
+        }
+
+        a {
+            text-decoration: none;
+            color: #3498db;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Welcome {{ nama }}</h2>
+
+    <br><br>
+    <a href="{{ url_for('index') }}">← Back to Home</a>
+
+</body>
+</html>
